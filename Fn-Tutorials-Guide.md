@@ -129,4 +129,4 @@ Links to resources where learners could go to learn more about this topic.
 
 ## Learn More
 * [Fn Project](https://github.com/fnproject/fn)
-* [Fn Project Tutorials](https://github.com/fnproject/tutorials)
+* [Fn Project Tutorials](https://fnproject.io/tutorials)
