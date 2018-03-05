@@ -3,7 +3,7 @@ This is a guide to creating a tutorial for the FN project.
 
 ## Before You Begin
 ### Background
-The goal of this guide is describe some of the techniques and conventions we use to create Fn tutorials. We want to achieve some consistency in our tutorials but at the same time keeping things simple.
+The goal of this guide is describe some of the techniques and conventions we use to create Fn tutorials. We want to achieve some consistency in our tutorials but at the same time keep things simple.
 
 **Note:** As a bonus this guide it written using our tutorial template (provided at the end of this guide) as an example of its use.
 
