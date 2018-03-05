@@ -52,15 +52,29 @@ Try to use action verbs telling the learner what to do in section titles. For ex
 ### User Actions and Graphic
 Each time you want the user to do something precede that step with an icon followed by the command with the following format. For example:
 
+```markdown
+![User Input Icon](https://github.com/fnproject/tutorials/raw/master/Introduction/images/userinput.png)
+
+>```sh
+>export ENV_VAR=VALUE
+>```
+```
+
 ![User Input Icon](https://github.com/fnproject/tutorials/raw/master/Introduction/images/userinput.png)
 
 >```sh
 >export ENV_VAR=VALUE
 >```
 
-The icon should be on a line by itself that precedes the command. The command is contained in a **blockquote** within a **code block**.  This way the command will be syntax highlighted and indented from the left margin.
+The icon should be on a line by itself that precedes the command. The command is contained in a **code block** within a **blockquote**.  The command is syntax highlighted and indented from the left margin.
 
 If you don't want syntax highlighting for your command, you can use simple syntax. For example:
+
+```markdown
+![User Input Icon](https://github.com/fnproject/tutorials/raw/master/Introduction/images/userinput.png)
+
+>`fn start`
+```
 
 ![User Input Icon](https://github.com/fnproject/tutorials/raw/master/Introduction/images/userinput.png)
 
