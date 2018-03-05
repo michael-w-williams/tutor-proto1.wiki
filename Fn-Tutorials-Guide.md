@@ -58,7 +58,7 @@ Each time you want the user to do something precede that step with an icon follo
 >export ENV_VAR=VALUE
 >```
 
-The icon should be on a line by itself that precedes the command. The command is containted in a **blockquote** within a **code block**.  This way the command will be syntax highlighted and indented from the left margin.
+The icon should be on a line by itself that precedes the command. The command is contained in a **blockquote** within a **code block**.  This way the command will be syntax highlighted and indented from the left margin.
 
 If you don't want syntax highlighting for your command, you can use simple syntax. For example:
 
