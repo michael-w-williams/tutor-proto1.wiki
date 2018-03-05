@@ -23,7 +23,22 @@ Follow these steps.
 There are a few markdown formatting styles and techniques we use in our tutorials. The Jekyll theme relies on these to build HTML pages.
 
 ### Titles and Sections
-The tutorial title should be an h1 (#). Each section should start with and h2 (##). Try to use action verbs telling the learner what to do in section titles. For example, "Start Fn Server".
+The tutorial JavaScript navigation relies on your Markdown headers having a hierarchy. Thus, your headers should have a structure like: h1 (#) --> h2 (##) --> h3 (###). Nav is built based on this hierarchy. Without it, the left nav will not work properly.
+
+Here are example good tutorial structures.
+
+```markdown
+h1 -> h2 -> h3
+h1 -> h2
+
+# My title
+## My steps
+### My sub-steps
+```
+
+The tutorial title should be an h1 (#). Each section should start with and h2 (##). 
+
+Try to use action verbs telling the learner what to do in section titles. For example, "Start Fn Server".
 
 ### User Actions and Graphic
 Each time you want the user to do something precede that step with an icon followed by the command with the following format. For example:
