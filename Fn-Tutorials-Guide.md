@@ -25,7 +25,7 @@ There are a few markdown formatting styles and techniques we use in our tutorial
 ### Titles and Sections
 The tutorial JavaScript navigation relies on your Markdown headers having a hierarchy. Thus, your headers should have a structure like: h1 (#) --> h2 (##) --> h3 (###). Nav is built based on this hierarchy. Without it, the left nav will not work properly.
 
-Here are examples of good tutorial structures.
+Here are examples of **good tutorial structures**.
 
 ```markdown
 h1 -> h2
@@ -36,7 +36,7 @@ h1 -> h2 -> h3
 ### My sub-steps
 ```
 
-Here are examples of bad tutorial structures.
+Here are examples of **bad tutorial structures**.
 
 ```markdown
 h1 -> h1 -> h1
@@ -58,17 +58,17 @@ Each time you want the user to do something precede that step with an icon follo
 >export ENV_VAR=VALUE
 >```
 
-This format combines a blockquote with a code block to provide a unique way to identify a command.
+The icon should be on a line by itself that precedes the command. The command is containted in a **blockquote** within a **code block**.  This way the command will be syntax highlighted and indented from the left margin.
 
-If you don't want syntax highlighting for your command or are showing an Fn command that won't be syntax highlighted, you can use simple syntax. For example:
+If you don't want syntax highlighting for your command, you can use simple syntax. For example:
 
 ![User Input Icon](https://github.com/fnproject/tutorials/raw/master/Introduction/images/userinput.png)
 
 >`fn start`
 
-It save some typing and still looks decent.
+This approach saves some typing and still looks good.
 
-**Note:** Jekyll uses the [Rouge Syntax Highlighter](https://github.com/jneen/rouge) for code blocks. See that documentation for languages supported. 
+**Note:** Jekyll uses the [Rouge Syntax Highlighter](https://github.com/jneen/rouge) for code blocks. See that documentation for languages supported and which letter abbreviations to use for your code.
 
 
 ## Tutorial Template
