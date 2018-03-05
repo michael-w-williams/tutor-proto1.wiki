@@ -25,20 +25,29 @@ There are a few markdown formatting styles and techniques we use in our tutorial
 ### Titles and Sections
 The tutorial JavaScript navigation relies on your Markdown headers having a hierarchy. Thus, your headers should have a structure like: h1 (#) --> h2 (##) --> h3 (###). Nav is built based on this hierarchy. Without it, the left nav will not work properly.
 
-Here are example good tutorial structures.
+Here are examples of good tutorial structures.
 
 ```markdown
-h1 -> h2 -> h3
 h1 -> h2
+h1 -> h2 -> h3
 
 # My title
 ## My steps
 ### My sub-steps
 ```
 
-The tutorial title should be an h1 (#). Each section should start with and h2 (##). 
+Here are examples of bad tutorial structures.
 
-Try to use action verbs telling the learner what to do in section titles. For example, "Start Fn Server".
+```markdown
+h1 -> h1 -> h1
+h1 -> h3
+
+# Title
+# Step 1
+# Step 2
+```
+
+Try to use action verbs telling the learner what to do in section titles. For example, "Start Fn Server", "Create your Function".
 
 ### User Actions and Graphic
 Each time you want the user to do something precede that step with an icon followed by the command with the following format. For example:
